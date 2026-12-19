@@ -2,11 +2,6 @@
 
 A responsive portfolio website built with HTML, CSS and JavaScript.
 
-## Run locally
-1. Extract the ZIP file.
-2. Open the `portfolio_website` folder in VS Code.
-3. Open `index.html` in your browser, or use the Live Server extension.
-
 ## Personalise before publishing
 - Your name, initials, email, LinkedIn URL and college name have been pre-filled. Review them in `index.html`.
 - Add your photo: save your image as `profile.jpg` in the `assets` folder and update the image source in `index.html` from `assets/profile-placeholder.svg` to `assets/profile.jpg`.
